@@ -1,0 +1,16 @@
+{
+  "name": "code-review",
+  "version": "1.0.0",
+  "description": "A simple BOB mode for focused code review tasks",
+  "keywords": ["bob", "bobmode", "code-review", "review"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/bob-code-review-mode"
+  },
+  "bob": {
+    "type": "mode",
+    "slug": "code-review",
+    "category": "development"
+  },
+  "license": "MIT"
+}
